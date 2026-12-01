@@ -11,7 +11,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lorenzo-schiroli-34104b201"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <img src="https://img.shields.io/badge/Based_in-Italy-555?style=flat" alt="Based in Italy">
 </p>
 
 ### What I work on
