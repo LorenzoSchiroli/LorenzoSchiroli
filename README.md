@@ -31,7 +31,7 @@
 
 ### Experience
 
-- **AI Engineer, Data Reply** (2025 – now): an explainable recommender scoring 11M customers a month, up to 13x lift; a hybrid LLM + BERT document risk pipeline, 10–15% more accurate.
+- **AI Engineer, Reply** (2025 – now): an explainable recommender scoring 11M customers a month, up to 13x lift; a hybrid LLM + BERT document risk pipeline, 10–15% more accurate.
 - **ML Engineer, Farm4trade** (2023 – 2025): OCR accuracy from 75% to 95% on 1k animals a day; an on-premise VLM (Qwen2.5-VL, QLoRA) served CPU-only with llama.cpp.
 - **Data Scientist, Expert.ai** (2022 – 2023): table structure recognition from 40% to 80%; a general-purpose document extraction tool.
 
